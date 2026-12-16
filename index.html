@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>OviaMetric – forslag til samarbejde</title>
+<title>OviaMetric – forslag</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500..700&family=Inter:wght@400;600&display=swap">
 <style>
 :root{--dark:#0F1B2D;--light:#F7F6F2;--tone:#ECE9E1;--accent:#17705B;--mint:#8FE0C4;--soft:#4A5568;--softdark:#B9C6D6;--line:#D5D1C6}
@@ -12,59 +12,52 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--light);color:var(--dark);font-family:'Inter',Arial,sans-serif;font-size:18px;line-height:1.6;-webkit-text-size-adjust:100%}
 h1,h2,h3{font-family:'Space Grotesk',Arial,sans-serif;line-height:1.15;margin:0;text-wrap:balance}
-h1{font-size:clamp(40px,8vw,72px);font-weight:700}
+h1{font-size:clamp(44px,9vw,80px);font-weight:700}
 h2{font-size:clamp(28px,5vw,42px);font-weight:600}
-h3{font-size:22px;font-weight:600}
-p{margin:16px 0 0;max-width:68ch}
-.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+h3{font-size:21px;font-weight:600}
+p{margin:16px 0 0;max-width:60ch}
+.wrap{max-width:880px;margin:0 auto;padding:0 24px}
 section{padding:72px 0}
 .dark{background:var(--dark);color:var(--light)}
 .tone{background:var(--tone)}
-.green{background:var(--accent);color:var(--light)}
+.green{background:linear-gradient(135deg,#17705B,#0F4E40);color:var(--light)}
 .eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
 .dark .eyebrow{color:var(--mint)}
 .green .eyebrow{color:var(--light)}
-.lead{font-size:20px;color:var(--soft)}
+.lead{font-size:21px;color:var(--soft)}
 .dark .lead,.dark .muted{color:var(--softdark)}
+.green .lead{color:#E3F4EE}
 .muted{font-size:15px;color:var(--soft)}
-.hero{padding:96px 0 80px}
-.grid{display:grid;gap:16px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-.card{background:var(--tone);border-radius:14px;padding:24px}
+.grid{display:grid;gap:16px;margin-top:32px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--tone);border-radius:14px;padding:24px;transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,27,45,.12)}
 .tone .card{background:var(--light)}
 .dark .card{background:#1A2A42}
 .card p{margin-top:10px;font-size:16px;color:var(--soft)}
 .dark .card p{color:var(--softdark)}
-.card ul{margin:12px 0 0;padding-left:20px;font-size:16px;color:var(--soft)}
-.card li{margin-bottom:8px}
 .big{font-family:'Space Grotesk',Arial,sans-serif;font-size:52px;font-weight:700;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
 .dark .big{color:var(--mint)}
-.statement{font-family:'Space Grotesk',Arial,sans-serif;font-size:clamp(26px,4.6vw,40px);font-weight:600;line-height:1.2;max-width:24ch;margin:0}
-.scroll{overflow-x:auto;margin-top:28px}
-table{border-collapse:collapse;width:100%;min-width:560px;font-size:16px;font-variant-numeric:tabular-nums}
-th{text-align:left;font-size:13px;font-weight:600;color:var(--accent);padding:0 16px 10px 0;border-bottom:2px solid var(--dark)}
-td{padding:14px 16px 14px 0;border-bottom:1px solid var(--line);vertical-align:top}
-td.name{font-family:'Space Grotesk',Arial,sans-serif;font-weight:600}
-tr.pick td{background:#DDEFE8}
-tr.pick td.name{padding-left:12px}
 ol.steps{list-style:none;margin:28px 0 0;padding:0;counter-reset:s}
-ol.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:8px;padding:14px 0;border-top:1px solid var(--line)}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;gap:8px;padding:16px 0;border-top:1px solid var(--line)}
 .dark ol.steps li{border-color:#2A3B55}
-ol.steps li::before{content:counter(s);font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;font-size:24px;color:var(--accent)}
-.dark ol.steps li::before{color:var(--mint)}
-ol.steps b{display:block}
-a{color:inherit}
-
+.green ol.steps li{border-color:rgba(255,255,255,.25)}
+ol.steps li::before{content:counter(s);font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;font-size:26px;color:var(--accent)}
+.dark ol.steps li::before,.green ol.steps li::before{color:var(--mint)}
+ol.steps b{display:block;font-size:19px}
+ol.steps span{color:var(--soft);font-size:16px}
+.dark ol.steps span{color:var(--softdark)}
+.green ol.steps span{color:#E3F4EE}
+.two{display:grid;gap:16px;margin-top:28px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.two ul{margin:12px 0 0;padding-left:20px;font-size:16px;color:var(--soft)}
+.two li{margin-bottom:6px}
 .progress{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--mint),var(--accent));transform-origin:0 50%;transform:scaleX(0);z-index:10}
 .hero{position:relative;overflow:hidden;padding:120px 0 104px}
 .hero .wrap{position:relative}
 .glow{position:absolute;inset:-40%;background:radial-gradient(38% 38% at 28% 38%,rgba(143,224,196,.28),transparent 70%),radial-gradient(34% 34% at 72% 62%,rgba(23,112,91,.55),transparent 70%);filter:blur(20px);animation:drift 16s ease-in-out infinite alternate}
 @keyframes drift{from{transform:translate3d(-4%,-3%,0) rotate(0deg)}to{transform:translate3d(5%,4%,0) rotate(8deg)}}
 .hero h1{background:linear-gradient(100deg,#F7F6F2 30%,var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
-.card{transition:transform .25s ease,box-shadow .25s ease}
-.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,27,45,.12)}
-.green{background:linear-gradient(135deg,#17705B,#0F4E40)}
 .bars{margin-top:28px;display:grid;gap:12px}
-.bar{display:grid;grid-template-columns:92px 1fr 118px;gap:12px;align-items:center;font-size:15px}
+.bar{display:grid;grid-template-columns:96px 1fr 124px;gap:12px;align-items:center;font-size:15px}
 .bar .lab{color:var(--soft)}
 .bar .val{font-family:'Space Grotesk',Arial,sans-serif;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
 .track{display:block;height:14px;border-radius:99px;background:var(--tone);overflow:hidden}
@@ -73,7 +66,7 @@ a{color:inherit}
 .js .reveal.in{opacity:1;transform:none}
 .js .fill{transform:scaleX(0);transition:transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
 .js .bars.in .fill{transform:scaleX(1)}
-tr.pick td{transition:background .6s ease}
+@media (max-width:520px){.bar{grid-template-columns:78px 1fr 104px;font-size:14px}}
 @media (prefers-reduced-motion:reduce){.glow{animation:none}.js .reveal{opacity:1;transform:none;transition:none}.js .fill{transform:none;transition:none}.card{transition:none}}
 </style>
 </head>
@@ -81,168 +74,86 @@ tr.pick td{transition:background .6s ease}
 <div class="progress" aria-hidden="true"></div>
 
 <section class="dark hero"><div class="glow" aria-hidden="true"></div><div class="wrap">
-<p class="eyebrow">Udkast · december 2026 · 5 minutters læsning</p>
-<h1>OviaMetric: forslag til samarbejde</h1>
-<p class="lead">Et udspil til, hvordan vi kan arbejde sammen, så det giver mening for os begge. Intet er aftalt, og alt kan ændres.</p>
-<p class="muted">Fra Ronny, OviaSpecs</p>
+<p class="eyebrow">Forslag · 2 minutters læsning</p>
+<h1>OviaMetric + Emil</h1>
+<p class="lead">Jeg bygger og driver det hele. Du åbner et par døre. Du tjener på det, du sætter i gang.</p>
+<p class="muted">Fra Ronny · Udkast, alt kan ændres</p>
 </div></section>
 
 <section><div class="wrap">
-<p class="eyebrow">Hvor vi er</p>
-<h2>Én betalende pilot. Resten er ikke bevist endnu.</h2>
-<p>OviaMetric viser en Shopify-butiks reelle fortjeneste: ordrer, kostpriser, annonceforbrug og faste udgifter samlet ét sted. Danmark først, så Skandinavien. Jeg vil hellere vise dig de rigtige tal end pæne tal.</p>
+<p class="eyebrow">Kort fortalt</p>
+<h2>OviaMetric viser Shopify-butikker, hvad de reelt tjener</h2>
 <div class="grid">
-<div class="card"><div class="big">1</div><p>betalende pilotbutik, 200 kr./md.</p></div>
-<div class="card"><div class="big">500</div><p>kr./md. for de næste piloter</p></div>
+<div class="card"><div class="big">1</div><p>betalende pilotbutik i dag</p></div>
+<div class="card"><div class="big">500</div><p>kr./md. pr. ny kunde</p></div>
 <div class="card"><div class="big">100</div><p>betalende kunder er målet inden for et år</p></div>
 </div>
 </div></section>
 
-<section class="dark"><div class="wrap">
-<p class="eyebrow">Hvor vi vil hen</p>
-<h2>Ét sted, hvor butiksejeren ser alt</h2>
-<p class="lead">Det var din egen observation, at ingen samler hele økosystemet. Det er retningen, men kun første trin findes i dag.</p>
-<div class="grid">
-<div class="card"><h3>Nu</h3><p>Reel fortjeneste i ét overblik.</p></div>
-<div class="card"><h3>Næste</h3><p>Sporing og annoncer: hvilke annoncer tjener penge, på tværs af Meta og Google.</p></div>
-<div class="card"><h3>Senere</h3><p>E-mail, adfærd på siden, konkurrenternes annoncer og en AI-assistent oven på tallene.</p></div>
-</div>
-<p class="muted">Reglen: næste trin bygges først, når betalende kunder beder om det.</p>
-</div></section>
-
 <section class="tone"><div class="wrap">
-<p class="eyebrow">Det, der bremser</p>
-<h2>Jeg kan ikke selv eje Shopify-kontoen endnu</h2>
-<p>Det kan jeg tidligst om cirka otte måneder. Indtil da er der to måder at få en butik på, og kun den ene kan vokse.</p>
-<div class="grid">
-<div class="card"><h3>Uden en anden kontoejer</h3><ul><li>Hver butik opretter sin egen app</li><li>Opsætning i hånden pr. kunde</li><li>Kan ikke nå 100 kunder</li></ul></div>
-<div class="card"><h3>Med dig som kontoejer</h3><ul><li>Én app til alle butikker</li><li>Kunden installerer selv</li><li>Vi kan starte nu</li></ul></div>
-</div>
+<p class="eyebrow">Det skal jeg bruge fra dig</p>
+<h2>Tre ting. Resten klarer jeg.</h2>
+<ol class="steps">
+<li><div><b>Stå som ejer af Shopify-kontoen</b><span>Indtil jeg selv kan overtage den om cirka otte måneder. Det kan jeg ikke endnu, og det er det, der holder mig tilbage.</span></div></li>
+<li><div><b>Introducere butikker fra dit netværk</b><span>En besked eller et opkald. Så tager jeg den derfra.</span></div></li>
+<li><div><b>Et kort tjek en gang om måneden</b><span>En halv time, når det passer dig. Bare sig til, hvis jeg er ved at lave en dum fejl.</span></div></li>
+</ol>
+<p class="muted">Produkt, salg, opsætning, support og alle udgifter står jeg for. Du skal ikke bruge tid på driften.</p>
 </div></section>
 
 <section><div class="wrap">
-<p class="eyebrow">Mine valg</p>
-<h2>Fire veje. Kun én giver også kunder.</h2>
-<p>Jeg har kigget på alternativerne, så du kan se, hvorfor jeg spørger dig.</p>
-<div class="scroll"><table>
-<tr><th>Vej</th><th>Hastighed</th><th>Fordel</th><th>Hul</th></tr>
-<tr><td class="name">Vente</td><td>Langsom</td><td>Jeg ejer alt selv</td><td>Otte måneder med håndopsætning pr. butik</td></tr>
-<tr><td class="name">Familien</td><td>Middel</td><td>Ingen ejerandel væk</td><td>Kender ikke e-handel og har ikke netværket</td></tr>
-<tr><td class="name">En investor</td><td>Middel</td><td>Penge til at bygge hurtigere</td><td>For tidligt med én kunde, og løser ikke kontoen</td></tr>
-<tr class="pick"><td class="name">Dig (mit forslag)</td><td>Hurtig</td><td>Konto, erfaring og butikker, der vil teste</td><td>Du har mange projekter, så tiden skal aftales</td></tr>
-</table></div>
+<p class="eyebrow">Det får du</p>
+<h2>Lidt for at være med. Mest for resultater.</h2>
+<div class="grid">
+<div class="card"><div class="big">25 %</div><p>af omsætningen det første år fra hver kunde, du henter</p></div>
+<div class="card"><div class="big">2 %</div><p>ejerandel for at stå som kontoejer. Optjenes over 2 år.</p></div>
+<div class="card"><div class="big">+0,5 %</div><p>ekstra pr. 10 kunder, du henter, der bliver mindst et halvt år. Op til 5 % i alt.</p></div>
+</div>
+<p class="muted">En almindelig rådgiver i et nyt selskab får typisk under 1 %. Du får mere, fordi du lægger navn til kontoen.</p>
+</div></section>
+
+<section class="tone"><div class="wrap">
+<p class="eyebrow">I kroner</p>
+<h2>Din andel pr. måned</h2>
+<div class="bars" aria-hidden="true">
+<div class="bar"><span class="lab">10 kunder</span><span class="track"><span class="fill" style="--w:10%"></span></span><span class="val">1.250 kr.</span></div>
+<div class="bar"><span class="lab">25 kunder</span><span class="track"><span class="fill" style="--w:25%"></span></span><span class="val">3.125 kr.</span></div>
+<div class="bar"><span class="lab">50 kunder</span><span class="track"><span class="fill" style="--w:50%"></span></span><span class="val">6.250 kr.</span></div>
+<div class="bar"><span class="lab">100 kunder</span><span class="track"><span class="fill" style="--w:100%"></span></span><span class="val">12.500 kr.</span></div>
+</div>
+<p class="muted">Kunder, du selv har hentet. 25 % af 500 kr./md. pr. kunde i deres første år. Eksempel, ikke prognose.</p>
 </div></section>
 
 <section class="green"><div class="wrap">
-<p class="eyebrow">Forslaget</p>
-<p class="statement">Du åbner døren og netværket. Jeg bygger og driver. Du tjener på det, du rent faktisk flytter.</p>
-<p>Lidt for at være med. Mest for resultater. Så er det fair, uanset om du bruger to timer om ugen eller tyve.</p>
-</div></section>
-
-<section class="tone"><div class="wrap">
-<p class="eyebrow">Før vi taler procenter</p>
-<h2>Fem ting, vi skal være enige om</h2>
-<p>De fleste samarbejder går skævt på det her og ikke på procenterne. Jeg vil gerne høre dine svar, før vi aftaler noget.</p>
-<ol class="steps">
-<li><div><b>Målet</b>Bygger vi for at sælge om nogle år, eller for at drive det længe?</div></li>
-<li><div><b>Tiden</b>Hvor mange timer om ugen lægger hver af os, skrevet ned?</div></li>
-<li><div><b>Beslutninger</b>Hvad bestemmer jeg alene, og hvad skal vi være to om?</div></li>
-<li><div><b>Pengene</b>Geninvesterer vi overskuddet, eller udbetaler vi det?</div></li>
-<li><div><b>Bruddet</b>Hvordan skilles vi, hvis en af os vil noget andet?</div></li>
-</ol>
+<p class="eyebrow">Hvis du ser noget større</p>
+<h2>Døren står åben</h2>
+<p class="lead">Det ovenfor er nok for mig. Men vil du selv bruge mere tid på det, kan din andel vokse med det. Det tager vi, hvis det bliver aktuelt.</p>
 </div></section>
 
 <section><div class="wrap">
-<p class="eyebrow">Hvem gør hvad</p>
-<h2>Du bruger få timer. Jeg bruger alle mine.</h2>
-<div class="grid">
-<div class="card"><h3>Dig</h3><ul><li>Står som ejer af Shopify-kontoen og appen, til jeg selv kan overtage</li><li>Introducerer butikker fra dit netværk</li><li>Én times sparring hver anden uge</li><li>Siger til, når jeg er ved at lave en dum fejl</li></ul></div>
-<div class="card"><h3>Mig</h3><ul><li>Bygger og driver produktet</li><li>Onboarder og supporterer hver kunde</li><li>Betaler alle udgifter gennem OviaSpecs</li><li>Bestemmer over produkt og retning</li></ul></div>
+<p class="eyebrow">Sikkerhed</p>
+<h2>Ingen af os skal kunne tabe på det</h2>
+<div class="two">
+<div class="card"><h3>For dig</h3><ul><li>Ingen udgifter</li><li>Stop med 30 dages varsel</li><li>Du beholder det, du har optjent</li><li>Ansvar for kundedata står på skrift</li></ul></div>
+<div class="card"><h3>For mig</h3><ul><li>Kode og kunder tilhører OviaSpecs</li><li>Kontoen overdrages til mig senere</li><li>Ingen konkurrerende profit-tracker ved siden af</li></ul></div>
 </div>
-<p class="muted">Timetallet er mit gæt. Ret det til det, der er realistisk for dig.</p>
-</div></section>
-
-<section class="tone"><div class="wrap">
-<p class="eyebrow">Hvad du får</p>
-<h2>Tre dele, og to af dem følger resultater</h2>
-<div class="grid">
-<div class="card"><div class="big">25 %</div><p>af omsætningen i 12 måneder fra hver kunde, du henter. Udbetales løbende.</p></div>
-<div class="card"><div class="big">2 %</div><p>ejerandel for at stå som kontoejer og sparre. Optjenes over 2 år, intet de første 6 måneder.</p></div>
-<div class="card"><div class="big">+0,5 %</div><p>ejerandel for hver 10 kunder, du henter, og som har betalt i mindst 6 måneder. Loft på 5 % i alt.</p></div>
-</div>
-<p>Jeg har taget udgangspunkt i, hvad der er normalt: rådgivere i helt nye selskaber får typisk under 1 %, og henvisningspartnere i software får typisk 20 til 30 % af første års omsætning. Du ligger over på ejerandelen, fordi du også lægger navn til kontoen.</p>
-<p class="muted">Tallene er mit udspil. Ejerandelen er en skriftlig ret til andele, indtil der findes et selskab at eje dem i.</p>
-</div></section>
-
-<section><div class="wrap">
-<p class="eyebrow">Regneeksempel</p>
-<h2>Hvad det betyder i kroner</h2>
-<div class="bars" aria-hidden="true">
-<div class="bar"><span class="lab">10 kunder</span><span class="track"><span class="fill" style="--w:20%"></span></span><span class="val">1.250 kr./md.</span></div>
-<div class="bar"><span class="lab">20 kunder</span><span class="track"><span class="fill" style="--w:40%"></span></span><span class="val">2.500 kr./md.</span></div>
-<div class="bar"><span class="lab">50 kunder</span><span class="track"><span class="fill" style="--w:100%"></span></span><span class="val">6.250 kr./md.</span></div>
-</div>
-<div class="scroll"><table>
-<tr><th>Kunder, du henter</th><th>Deres omsætning pr. md.</th><th>Din andel pr. md.</th><th>Din andel første år</th><th>Din ejerandel</th></tr>
-<tr><td class="name">10</td><td>5.000 kr.</td><td>1.250 kr.</td><td>15.000 kr.</td><td>2,5 %</td></tr>
-<tr><td class="name">20</td><td>10.000 kr.</td><td>2.500 kr.</td><td>30.000 kr.</td><td>3 %</td></tr>
-<tr><td class="name">50</td><td>25.000 kr.</td><td>6.250 kr.</td><td>75.000 kr.</td><td>4,5 %</td></tr>
-</table></div>
-<p>De løbende penge er små i starten, og det ved jeg godt. Det, der kan blive noget værd, er ejerandelen. Den vokser, når du henter kunder, eller hvis du selv vælger at gå mere ind i det (se næste afsnit).</p>
-<p class="muted">Eksempel, ikke prognose. Regnet med 500 kr./md. pr. kunde ekskl. moms, og at alle kunder bliver i 12 måneder. Ejerandel forudsætter fuld optjening, og at kunderne har betalt i mindst 6 måneder.</p>
-</div></section>
-
-<section class="dark"><div class="wrap">
-<p class="eyebrow">Hvis du vil mere</p>
-<h2>Ser du noget større, står døren åben</h2>
-<p class="lead">Trin 1 er nok for mig, og jeg forventer ikke mere. Men vil du selv fokusere mere på det, skal du have en fair mulighed for en større andel.</p>
-<div class="grid">
-<div class="card"><h3>Trin 1: Døråbner</h3><p>Kontoejer og sparring. Det er det, tallene ovenfor dækker.</p></div>
-<div class="card"><h3>Trin 2: Aktiv partner</h3><p>Dit valg, når som helst. Du tager fast tid hver uge og et ansvarsområde, og din andel vokser med det, du tager på dig.</p></div>
-<div class="card"><h3>Trin 3: Medinvestor</h3><p>Kommer der en investeringsrunde, har du ret til at være med først, på samme vilkår som de andre.</p></div>
-</div>
-<p class="muted">Der står ingen procenter på trin 2 endnu, fordi de afhænger af, hvor meget du vil ind i det. Andelen optjenes over tid ligesom resten, så den følger det, du faktisk lægger i.</p>
-</div></section>
-
-<section class="tone"><div class="wrap">
-<p class="eyebrow">Hvis det går galt</p>
-<h2>Vi skal begge kunne gå uden at miste noget</h2>
-<div class="grid">
-<div class="card"><h3>Din sikkerhed</h3><ul><li>OviaSpecs betaler alle udgifter</li><li>Ansvar for kundedata skrives ned, så du ikke hænger på mine fejl</li><li>Du kan trække dig med 30 dages varsel</li><li>Du beholder det, du har optjent</li></ul></div>
-<div class="card"><h3>Min sikkerhed</h3><ul><li>Kode, brand og kundedata tilhører OviaSpecs</li><li>Appen og kontoen overdrages til mig, når jeg selv kan eje dem</li><li>Ingen konkurrerende profit-tracker ved siden af</li><li>Stopper du inden 6 måneder, bortfalder ejerandelen</li></ul></div>
-</div>
-<p>Som kontoejer er det dig, Shopify og kunderne ser. Det er det punkt, du bør presse mig mest på.</p>
-</div></section>
-
-<section><div class="wrap">
-<p class="eyebrow">Før vi skriver under</p>
-<h2>Fire ting, jeg ikke kan love endnu</h2>
-<ol class="steps">
-<li><div><b>Shopify skal sige ja skriftligt</b>Både til opsætningen og til, at appen kan overdrages senere. Siger de nej, falder modellen, og det undersøger jeg nu.</div></li>
-<li><div><b>En jurist skal læse aftalen</b>Også hvordan den underskrives korrekt på min side. Jeg betaler.</div></li>
-<li><div><b>Ejerandele kræver et ApS</b>Det koster 20.000 kr. i kapital og kommer, når der er kunder nok.</div></li>
-<li><div><b>Din tid</b>Hvor meget du realistisk har. Det ved kun du.</div></li>
-</ol>
+<p class="muted">Før vi skriver under: Shopify skal sige ja skriftligt til opsætningen, og en jurist læser aftalen. Det undersøger og betaler jeg.</p>
 </div></section>
 
 <section class="dark"><div class="wrap">
 <p class="eyebrow">Næste skridt</p>
-<h2>Hvad skal ændres, før du siger ja?</h2>
-<ol class="steps">
-<li><div>Du skriver, hvad der er skævt i forslaget. Gerne bare tre linjer i en besked.</div></li>
-<li><div>Jeg får svar fra Shopify og skriver aftalen på én side.</div></li>
-<li><div>Juristen læser den, vi skriver under, og du introducerer de første to butikker.</div></li>
-</ol>
-<p class="muted">Siger du nej, vil jeg stadig gerne have din ærlige mening om produktet.</p>
+<h2>Hvad siger du?</h2>
+<p class="lead">Svar bare kort: er du med, og er der noget, der skal ændres? Så klarer jeg resten.</p>
+<p class="muted">Siger du nej, vil jeg stadig gerne høre din mening om produktet.</p>
 </div></section>
 
 <script>
 (function(){
 var root=document.documentElement;root.classList.add('js');
 var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-var sel='.wrap > .eyebrow,.wrap > h1,.wrap > h2,.wrap > p,.wrap > .statement,.grid > .card,.scroll,ol.steps > li,.bars';
+var sel='.wrap > .eyebrow,.wrap > h1,.wrap > h2,.wrap > p,.grid > .card,.two > .card,ol.steps > li,.bars';
 var els=[].slice.call(document.querySelectorAll(sel));
-els.forEach(function(el){el.classList.add('reveal');var sib=[].slice.call(el.parentNode.children).filter(function(c){return c.classList.contains('reveal')||c===el});el.style.setProperty('--d',Math.min(sib.indexOf(el),6)*70+'ms')});
+els.forEach(function(el){var sib=[].slice.call(el.parentNode.children);el.classList.add('reveal');el.style.setProperty('--d',Math.min(sib.indexOf(el),6)*70+'ms')});
 [].forEach.call(document.querySelectorAll('.bar .fill'),function(f,i){f.style.setProperty('--d',(200+i*150)+'ms')});
 function count(el){
  var t=el.textContent.trim(),m=t.match(/^([^0-9]*)([0-9]+(?:,[0-9]+)?)(.*)$/);if(!m||reduce)return;
