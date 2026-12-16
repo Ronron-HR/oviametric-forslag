@@ -53,11 +53,34 @@ ol.steps li::before{content:counter(s);font-family:'Space Grotesk',Arial,sans-se
 .dark ol.steps li::before{color:var(--mint)}
 ol.steps b{display:block}
 a{color:inherit}
+
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--mint),var(--accent));transform-origin:0 50%;transform:scaleX(0);z-index:10}
+.hero{position:relative;overflow:hidden;padding:120px 0 104px}
+.hero .wrap{position:relative}
+.glow{position:absolute;inset:-40%;background:radial-gradient(38% 38% at 28% 38%,rgba(143,224,196,.28),transparent 70%),radial-gradient(34% 34% at 72% 62%,rgba(23,112,91,.55),transparent 70%);filter:blur(20px);animation:drift 16s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate3d(-4%,-3%,0) rotate(0deg)}to{transform:translate3d(5%,4%,0) rotate(8deg)}}
+.hero h1{background:linear-gradient(100deg,#F7F6F2 30%,var(--mint));-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(15,27,45,.12)}
+.green{background:linear-gradient(135deg,#17705B,#0F4E40)}
+.bars{margin-top:28px;display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:92px 1fr 118px;gap:12px;align-items:center;font-size:15px}
+.bar .lab{color:var(--soft)}
+.bar .val{font-family:'Space Grotesk',Arial,sans-serif;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.track{display:block;height:14px;border-radius:99px;background:var(--tone);overflow:hidden}
+.fill{display:block;height:100%;width:var(--w);border-radius:99px;background:linear-gradient(90deg,var(--accent),#2FA888);transform-origin:0 50%}
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.js .reveal.in{opacity:1;transform:none}
+.js .fill{transform:scaleX(0);transition:transform 1s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.js .bars.in .fill{transform:scaleX(1)}
+tr.pick td{transition:background .6s ease}
+@media (prefers-reduced-motion:reduce){.glow{animation:none}.js .reveal{opacity:1;transform:none;transition:none}.js .fill{transform:none;transition:none}.card{transition:none}}
 </style>
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 
-<section class="dark hero"><div class="wrap">
+<section class="dark hero"><div class="glow" aria-hidden="true"></div><div class="wrap">
 <p class="eyebrow">Udkast · december 2026 · 5 minutters læsning</p>
 <h1>OviaMetric: forslag til samarbejde</h1>
 <p class="lead">Et udspil til, hvordan vi kan arbejde sammen, så det giver mening for os begge. Intet er aftalt, og alt kan ændres.</p>
@@ -71,7 +94,7 @@ a{color:inherit}
 <div class="grid">
 <div class="card"><div class="big">1</div><p>betalende pilotbutik, 200 kr./md.</p></div>
 <div class="card"><div class="big">500</div><p>kr./md. for de næste piloter</p></div>
-<div class="card"><div class="big">50</div><p>betalende kunder er målet inden for et år</p></div>
+<div class="card"><div class="big">100</div><p>betalende kunder er målet inden for et år</p></div>
 </div>
 </div></section>
 
@@ -92,7 +115,7 @@ a{color:inherit}
 <h2>Jeg kan ikke selv eje Shopify-kontoen endnu</h2>
 <p>Det kan jeg tidligst om cirka otte måneder. Indtil da er der to måder at få en butik på, og kun den ene kan vokse.</p>
 <div class="grid">
-<div class="card"><h3>Uden en anden kontoejer</h3><ul><li>Hver butik opretter sin egen app</li><li>Opsætning i hånden pr. kunde</li><li>Kan ikke nå 50 kunder</li></ul></div>
+<div class="card"><h3>Uden en anden kontoejer</h3><ul><li>Hver butik opretter sin egen app</li><li>Opsætning i hånden pr. kunde</li><li>Kan ikke nå 100 kunder</li></ul></div>
 <div class="card"><h3>Med dig som kontoejer</h3><ul><li>Én app til alle butikker</li><li>Kunden installerer selv</li><li>Vi kan starte nu</li></ul></div>
 </div>
 </div></section>
@@ -154,6 +177,11 @@ a{color:inherit}
 <section><div class="wrap">
 <p class="eyebrow">Regneeksempel</p>
 <h2>Hvad det betyder i kroner</h2>
+<div class="bars" aria-hidden="true">
+<div class="bar"><span class="lab">10 kunder</span><span class="track"><span class="fill" style="--w:20%"></span></span><span class="val">1.250 kr./md.</span></div>
+<div class="bar"><span class="lab">20 kunder</span><span class="track"><span class="fill" style="--w:40%"></span></span><span class="val">2.500 kr./md.</span></div>
+<div class="bar"><span class="lab">50 kunder</span><span class="track"><span class="fill" style="--w:100%"></span></span><span class="val">6.250 kr./md.</span></div>
+</div>
 <div class="scroll"><table>
 <tr><th>Kunder, du henter</th><th>Deres omsætning pr. md.</th><th>Din andel pr. md.</th><th>Din andel første år</th><th>Din ejerandel</th></tr>
 <tr><td class="name">10</td><td>5.000 kr.</td><td>1.250 kr.</td><td>15.000 kr.</td><td>2,5 %</td></tr>
@@ -208,5 +236,28 @@ a{color:inherit}
 <p class="muted">Siger du nej, vil jeg stadig gerne have din ærlige mening om produktet.</p>
 </div></section>
 
+<script>
+(function(){
+var root=document.documentElement;root.classList.add('js');
+var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var sel='.wrap > .eyebrow,.wrap > h1,.wrap > h2,.wrap > p,.wrap > .statement,.grid > .card,.scroll,ol.steps > li,.bars';
+var els=[].slice.call(document.querySelectorAll(sel));
+els.forEach(function(el){el.classList.add('reveal');var sib=[].slice.call(el.parentNode.children).filter(function(c){return c.classList.contains('reveal')||c===el});el.style.setProperty('--d',Math.min(sib.indexOf(el),6)*70+'ms')});
+[].forEach.call(document.querySelectorAll('.bar .fill'),function(f,i){f.style.setProperty('--d',(200+i*150)+'ms')});
+function count(el){
+ var t=el.textContent.trim(),m=t.match(/^([^0-9]*)([0-9]+(?:,[0-9]+)?)(.*)$/);if(!m||reduce)return;
+ var target=parseFloat(m[2].replace(',','.')),dec=(m[2].split(',')[1]||'').length,start=null;
+ function step(ts){if(!start)start=ts;var k=Math.min((ts-start)/900,1);k=1-Math.pow(1-k,3);
+  el.textContent=m[1]+(target*k).toFixed(dec).replace('.',',')+m[3];if(k<1)requestAnimationFrame(step);else el.textContent=t}
+ requestAnimationFrame(step)}
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');
+ var b=e.target.querySelector&&e.target.querySelector('.big');if(b)count(b);io.unobserve(e.target)})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+els.forEach(function(e){io.observe(e)});
+var bar=document.querySelector('.progress');
+function prog(){var h=document.documentElement.scrollHeight-window.innerHeight;bar.style.transform='scaleX('+(h>0?window.scrollY/h:0)+')'}
+window.addEventListener('scroll',prog,{passive:true});prog();
+})();
+</script>
 </body>
 </html>
